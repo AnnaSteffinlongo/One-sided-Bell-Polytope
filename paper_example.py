@@ -29,12 +29,15 @@ v1 = np.array([[0.5, 0.5, 0.3, 0.4],
 res = check(pA, v1)
 print("Table II:", "local" if res.local else "nonlocal")
 
-# Table IV violates more than one Bell inequality. The linear program returns one of the most violated
-# (with the weights of its conditions adding up to 1), and when several tie it may return any of them.
-# Here it returns the CHSH inequality for x = 1, 3; the paper shows Eq. (22), for x = 1, 2.
+# Table IV: the same, but p(1,1|1,3) = 0 instead of 0.1 (Eq. (16))
 v1[2, 1] = 0
 res = check(pA, v1)
 print("Table IV:", "local" if res.local else f"nonlocal, violation {-res.margin:.3f}")
+
+# Table IV violates more than one Bell inequality. The linear program returns one of the most violated
+# (with the weights of its conditions adding up to 1), and when several tie it may return any of them.
+# Here it returns the CHSH inequality for x = 1, 3; the paper shows Eq. (22), for x = 1, 2.
+
 
 # The Bell inequality that Table IV violates, from the dual of the linear program:
 #     sum of  w * z . v_b^(y)   <=   mu . pA

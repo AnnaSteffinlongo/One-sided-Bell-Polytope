@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# created by cutting planes (Checker mode "cutting"), not part of the stored data
+data/pool_*.json
+data/*.tmp

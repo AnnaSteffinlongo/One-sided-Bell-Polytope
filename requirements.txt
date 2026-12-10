@@ -1,0 +1,8 @@
+# Tested versions (Python 3.12); these numpy and scipy versions need Python >= 3.11.
+numpy>=2.4.1
+scipy>=1.16.3
+cvxpy>=1.8.0
+qutip>=5.2.3
+pynormaliz>=2.24
+# Default SDP solver, used for the paper's results. Needs a licence (free for academic use), see README.md.
+mosek>=11.1.3

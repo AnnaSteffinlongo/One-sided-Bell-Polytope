@@ -4,7 +4,7 @@ settings. The behaviour of Table II is local, the one of Table IV is nonlocal.
 Run:  python paper_example.py
 
 A behaviour is given in Collins-Gisin form (Eq. (5)), with settings and outcomes numbered from 1:
-  pA       = (1, p_A(1|1), p_A(1|2), p_A(1|3))                       Alice's marginals
+  pA       = (1, p_A(1|1), p_A(1|2), p_A(1|3))                        Alice's marginals
   v1[y-1]  = (p_B(1|y), p(1,1|1,y), p(1,1|2,y), p(1,1|3,y))           one row per setting y of Bob
 """
 import numpy as np
@@ -37,7 +37,6 @@ print("Table IV:", "local" if res.local else f"nonlocal, violation {-res.margin:
 # Table IV violates more than one Bell inequality. The linear program returns one of the most violated
 # (with the weights of its conditions adding up to 1), and when several tie it may return any of them.
 # Here it returns the CHSH inequality for x = 1, 3; the paper shows Eq. (22), for x = 1, 2.
-
 
 # The Bell inequality that Table IV violates, from the dual of the linear program:
 #     sum of  w * z . v_b^(y)   <=   mu . pA

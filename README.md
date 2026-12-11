@@ -1,6 +1,6 @@
 # The one-sided Bell polytope
 
-Code for the paper *An alternative approach to nonlocality: The one-sided Bell polytope*, [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX). It tests Bell locality with a linear program based on the one-sided Bell polytope defined in the paper.
+Code for the paper *An alternative approach to nonlocality: The one-sided Bell polytope*, [arXiv:2612.17107](https://arxiv.org/abs/2612.17107). It tests Bell locality with a linear program based on the one-sided Bell polytope defined in the paper.
 
 ## Requirements
 

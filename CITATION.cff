@@ -4,6 +4,13 @@ title: 'Code for "An alternative approach to nonlocality: The one-sided Bell pol
 authors:
   - family-names: Steffinlongo
     given-names: Anna
-    orcid: https://orcid.org/0000-0002-2036-8991
-date-released: 2026-12-10
-repository-code: "https://github.com/AnnaSteffinlongo/One-sided-Bell-Polytope"
+preferred-citation:
+  type: article
+  title: "An alternative approach to nonlocality: The one-sided Bell polytope"
+  authors:
+    - family-names: Steffinlongo
+      given-names: Anna
+    - family-names: Renner
+      given-names: Martin J.
+  year: 2026
+  url: "https://arxiv.org/abs/2612.17107"

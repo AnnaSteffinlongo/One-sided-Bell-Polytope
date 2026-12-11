@@ -80,4 +80,4 @@ By default, `Checker` without a stored file enumerates the conditions. With `mod
 
 ## Citation
 
-If you use this code, please cite [arXiv:XXXX.XXXXX](https://arxiv.org/abs/XXXX.XXXXX).
+If you use this code, please cite [arXiv:2612.17107](https://arxiv.org/abs/2612.17107).
